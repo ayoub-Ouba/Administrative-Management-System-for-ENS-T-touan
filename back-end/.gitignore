@@ -1,0 +1,28 @@
+# Fichiers compilés
+*.class
+
+# Dossiers de build
+bin/
+out/
+target/
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/
